@@ -1,0 +1,20 @@
+ACME Corp (ACME) Q3 2025 Earnings Call Transcript
+October 28, 2025
+
+CEO Jane Mitchell: Good afternoon, everyone. We're pleased to report another strong quarter. Revenue came in at $4.2 billion, up 18% year-over-year, driven by robust demand across our cloud and AI segments. Non-GAAP EPS was $3.45, beating consensus by $0.12.
+
+Our cloud infrastructure business grew 32% to $1.8 billion, now representing 43% of total revenue. The AI platform segment reached $680 million, nearly tripling from the same period last year. Enterprise adoption continues to accelerate — we added 340 new enterprise customers this quarter, bringing our total to over 4,200.
+
+CFO David Park: Gross margins expanded 210 basis points to 68.4%, reflecting improved operational efficiency and favorable mix shift toward higher-margin cloud services. Operating cash flow was $1.1 billion, and free cash flow reached $890 million. We repurchased $500 million of shares during the quarter.
+
+R&D spending increased to $620 million, or 14.8% of revenue, as we invest heavily in next-generation AI capabilities. We expect this to remain elevated through the first half of 2026.
+
+CEO Jane Mitchell: Looking at risks — the regulatory environment in the EU continues to evolve. The proposed AI Governance Act could require significant compliance investments starting in 2026. We estimate $50-80 million in additional annual compliance costs.
+
+Supply chain constraints for advanced GPUs remain a concern. While we've secured allocation through Q2 2026, lead times have extended to 38 weeks, up from 24 weeks a year ago. We're actively diversifying our supplier base.
+
+On guidance: for Q4, we expect revenue of $4.4 to $4.6 billion. Full-year 2025 revenue guidance is raised to $16.5 to $16.7 billion, up from our prior range of $16.0 to $16.3 billion. We expect non-GAAP operating margins to be approximately 28-29% for the full year.
+
+Looking ahead to 2026, we believe AI platform revenue will exceed $3 billion, representing continued strong growth. We're confident in our competitive position and the secular tailwinds driving enterprise AI adoption.
+
+Thank you. We'll now open the call for questions.
